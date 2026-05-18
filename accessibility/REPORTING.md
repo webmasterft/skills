@@ -24,6 +24,7 @@ Every finding in a remediation report MUST follow this exact high-fidelity struc
 ## 🏛️ Component Template: [Component Name]
 
 > [!IMPORTANT]
+> **STRICT COMPONENT ICON MANDATE:** All component section headers MUST be prefixed with the `🏛️` (Classical Roman Temple) emoji (e.g. `## 🏛️ Component-Level Audit: Component 1`).
 > **STRICT ORDERING MANDATE:** All issues within a component section MUST be ordered by severity: **MINOR → MODERATE → SERIOUS → BLOCKER**.
 > **NO SEVERITY IN TITLES:** Do NOT include the severity in the H3 title.
 
@@ -50,10 +51,12 @@ Every finding in a remediation report MUST follow this exact high-fidelity struc
  ### VPAT Header Format (STRICT)
  ```markdown
  Report Date: [Current Date] 
- Status: [Emoji] [Status Text] (e.g., 🔴 FAIL (Blocker & Serious Violations))
- Compliance Score: [XX.XX]% (Calculated across 42 evaluated criteria: [S] Supports, [P] Partially Supports, [D] Does Not Support)
+ Start Date: [Date Audit Started] (e.g., 2026-05-14)
+ Status: 🔴 FAIL (Blocker & Critical Violations) 
+ Compliance Score: 78.37% (Calculated across 37 evaluated criteria: 29 Supports, 0 Partially Supports, 8 Does Not Support)
  ```
+
  
  > [!IMPORTANT]
  > **The VPAT must include all 42 criteria in the conformance table**, even if N/A (mark as Supports with remark "N/A").
-
+ > **All criteria names inside the VPAT table (both passing and failing) MUST be formatted as links referencing their official W3C WCAG Understanding page.**

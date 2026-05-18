@@ -243,14 +243,14 @@ Status: 🔴 FAIL / 🟢 PASS (Brief summary of severity, e.g., Blocker & Critic
 ```
 
 ### 2. The VPAT Structure
-The VPAT section must use the following header and a single unified table (no principle split):
+The VPAT section must use the following header and a single unified table (no principle split). **Every single criteria in the table (both passing and failing) MUST include a clickable hyperlink referencing its official W3C WCAG Understanding page.**
 
 ```markdown
 # VPAT - 2.5 WCAG 2.1 / 2.2 AA
 
 | Criteria | Conformance Level | Remarks and Explanations |
 | :--- | :--- | :--- |
-| 1.1.1 Non-text Content (A) | Partially Supports | ... |
+| [1.1.1 Non-text Content (A)](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html) | Partially Supports | ... |
 ```
 
 ### 3. The Master Audit Structure

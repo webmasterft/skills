@@ -68,17 +68,27 @@ The agent MUST maintain a live **VPAT® 2.5 ACR** for **EACH audited URL** with 
 3.  **The Formula:**
     `((Supports * 1) + (Partially Supports * 0.5)) / Denominator * 100`
 4.  **Audit Trail:** No Screen Reader "Pass" or "Fail" is valid without cross-referencing an NVDA Log entry in the `reports/master-report.md`.
+5.  **Official References:** Every success criteria in the conformance table (both passing/Supports and failing/Partially Supports) MUST be formatted as a hyperlink referencing its official W3C WCAG Understanding documentation page.
+6.  **Strict Status Format Rule:**
+    ```markdown
+    Report Date: [Current Date] 
+    Start Date: [Date Audit Started] (e.g., 2026-05-14)
+    Status: 🔴 FAIL (Blocker & Critical Violations) 
+    Compliance Score: 78.37% (Calculated across 37 evaluated criteria: 29 Supports, 0 Partially Supports, 8 Does Not Support)
+    ```
+
 
 ## Phase 3: Reporting & Evidence Mandate (Mandatory)
 
 All audit findings MUST be organized using the following 3-tier hierarchy and the **High-Fidelity Preview** format:
 
 1.  **Tier 1: By Page** (Separate `.md` file per URL slug).
-2.  **Tier 2: By Component** (Markdown `##` sections).
+2.  **Tier 2: By Component** (Markdown `##` sections prefixed with the `🏛️` Classical Roman Temple emoji).
 3.  **Tier 3: The High-Fidelity Template:**
     - **Bulleted Metadata:** All fields (Severity, Impairments, etc.) MUST be bullet points.
     - **Strict Ordering:** All findings MUST be sorted from **MINOR to BLOCKER** within each component section.
     - **No Severity in Titles:** Titles must be descriptive only (no `[BLOCKER]` prefix).
+    - **Component Icon:** Every component heading MUST use the `🏛️` emoji prefix as its unified icon representation.
     - **Artifact Generation:** Always generate a `remediation_report_preview.md` in the artifacts directory for easy copy-paste.
 
 ---

@@ -88,9 +88,17 @@ const path = require('path');
   console.log('Landmarks saved to C:\\Oshyn\\VITAS\\a11y-audits\\evidence\\landmarks.md');
 
   console.log('Capturing full accessibility tree...');
-  const snapshot = await page.accessibility.snapshot();
-  fs.writeFileSync(path.join(outputDir, 'a11y_tree.json'), JSON.stringify(snapshot, null, 2));
-  console.log('Accessibility tree saved to C:\\Oshyn\\VITAS\\a11y-audits\\evidence\\a11y_tree.json');
+  try {
+    if (page.accessibility) {
+      const snapshot = await page.accessibility.snapshot();
+      fs.writeFileSync(path.join(outputDir, 'a11y_tree.json'), JSON.stringify(snapshot, null, 2));
+      console.log('Accessibility tree saved to C:\\Oshyn\\VITAS\\a11y-audits\\evidence\\a11y_tree.json');
+    } else {
+      console.log('page.accessibility is not available in this Playwright version.');
+    }
+  } catch (a11yErr) {
+    console.log('Failed to capture accessibility tree:', a11yErr.message);
+  }
 
   await browser.close();
   console.log('Done.');
